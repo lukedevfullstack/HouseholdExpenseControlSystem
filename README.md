@@ -30,6 +30,7 @@ O projeto foi estruturado para garantir a separação de responsabilidades e a t
 
 ### 1. Pré-requisitos
 * [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0) instalado.
+* Node
 
 ### 2. Passo a Passo
 No terminal, na pasta raiz da solução:
@@ -47,6 +48,11 @@ dotnet run
 ## O Swagger estará disponível em: https://localhost:5001/swagger
 
 Nota: O banco de dados SQLite (HouseholdExpense.db) é gerado automaticamente e já contém dados de exemplo (Seed) para Lucas (25 anos) e Joãozinho (10 anos).
+
+### Rodando o frontend
+```
+npm run
+```
 
 ### 🧪 Suíte de Testes
 Para garantir a integridade das regras financeiras, execute os testes unitários:
